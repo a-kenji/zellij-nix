@@ -114,11 +114,11 @@
     "zellij": {
       "flake": false,
       "locked": {
-        "lastModified": 1790336716,
-        "narHash": "sha256-IT+ebrJyHiab5AboJQ4FRH3yXHahZzVmHhvQOxnwv+U=",
+        "lastModified": 1797626650,
+        "narHash": "sha256-ESyT/TjdqqYCPq98J2csfWTXCHWNRV4sX6aqaV6RomA=",
         "owner": "zellij-org",
         "repo": "zellij",
-        "rev": "fc400dfef9ee79ca1412831f73d1f3c79699ea3f",
+        "rev": "ffc52e2e4ddb7896b264f5b4b91566d6d7e6fbd9",
         "type": "github"
       },
       "original": {
